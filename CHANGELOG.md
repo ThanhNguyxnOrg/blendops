@@ -200,3 +200,9 @@ Re-declared at 466a4a92232b after prepared commit fcd0a0e8eb2f failed its requir
 - chore(agent): sync npm and skills.sh distribution metadata ([7383b06](https://github.com/ThanhNguyxnOrg/blendops/commit/7383b06a668d24924ebb636cd48671a30903d555))
 - Update cross-spawn to address critical security advisory ([b24d5cf](https://github.com/ThanhNguyxnOrg/blendops/commit/b24d5cf806fcc7f953ac2e95ccdba0fa522053f0))
 
+## [2.0.2] - 2026-12-13
+
+### Other changes
+
+- chore(deps)(deps): bump fflate (#36) ([9aa2e8a](https://github.com/ThanhNguyxnOrg/blendops/commit/9aa2e8a7323721b101dd48912c6401f1d62e82ac))
+
