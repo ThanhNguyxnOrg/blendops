@@ -21,7 +21,6 @@
     ".editorconfig",
     ".gitattributes",
     ".github/workflows/ci.yml",
-    ".github/workflows/docs.yml",
     ".gitignore",
     "AGENTS.md",
     "CHANGELOG.md",

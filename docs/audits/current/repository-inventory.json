@@ -2,7 +2,7 @@
   "schemaVersion": "1.0.0",
   "auditPhase": "v1.0.0-current",
   "summary": {
-    "totalTrackedFiles": 608,
+    "totalTrackedFiles": 609,
     "npmPackageIncludedFiles": 417,
     "generatedTrackedFiles": 47,
     "canonicalSkillsCount": 16,
@@ -12,7 +12,7 @@
     "installTargetsCount": 26,
     "exactDuplicateGroupsCount": 2,
     "classificationCounts": {
-      "configuration": 38,
+      "configuration": 39,
       "documentation": 87,
       "historical_record": 21,
       "distribution_artifact": 15,
@@ -22,7 +22,7 @@
     },
     "subsystemCounts": {
       "repository-governance": 4,
-      "github-governance-ci": 14,
+      "github-governance-ci": 15,
       "documentation-governance": 8,
       "cli-distribution": 1,
       "bundles-and-packaging": 66,
@@ -44,7 +44,7 @@
     },
     "topLevelCounts": {
       "(root)": 15,
-      ".github": 14,
+      ".github": 15,
       "bin": 1,
       "bundles": 66,
       "docs": 104,
@@ -185,6 +185,21 @@
       "sha256": "b088be5eb7323783233870167791c0a2f57bd2f075a91360e9da745c50698255"
     },
     {
+      "path": ".github/CODEOWNERS",
+      "fileType": "CODEOWNERS",
+      "classification": "configuration",
+      "purpose": "GitHub code ownership and pull request review routing",
+      "owningSubsystem": "github-governance-ci",
+      "includedInNpmPackage": false,
+      "referencedByCi": false,
+      "referencedByOtherFiles": true,
+      "isGenerated": false,
+      "generatorScript": null,
+      "safeToMoveOrRemove": false,
+      "byteSize": 160,
+      "sha256": "a1a89773a8193b0ea11bde5dd53575c3e742a0975fba3a144ad366936b5b8642"
+    },
+    {
       "path": ".github/ISSUE_TEMPLATE/bug_report.md",
       "fileType": ".md",
       "classification": "configuration",
@@ -301,8 +316,23 @@
       "isGenerated": false,
       "generatorScript": null,
       "safeToMoveOrRemove": false,
-      "byteSize": 3444,
-      "sha256": "9ceef46f3f76bedec3c02fe262bf5b6eaaedd3b9cd8c9f1ce1e4c837d7588a3e"
+      "byteSize": 2846,
+      "sha256": "6755766e65b35a7541a1bcecdb4c3310b8d830477aa819448566d6e35c54913c"
+    },
+    {
+      "path": ".github/workflows/agent-pr-trigger.yml",
+      "fileType": ".yml",
+      "classification": "configuration",
+      "purpose": "GitHub Actions CI/CD and repository automation workflow definition",
+      "owningSubsystem": "github-governance-ci",
+      "includedInNpmPackage": false,
+      "referencedByCi": true,
+      "referencedByOtherFiles": true,
+      "isGenerated": false,
+      "generatorScript": null,
+      "safeToMoveOrRemove": false,
+      "byteSize": 296,
+      "sha256": "91dc705076fbca1ec226a3f8ef54a1a28cc6184a21bd976e8e3a5bc88d5222b2"
     },
     {
       "path": ".github/workflows/agent-pr-worker.yml",
@@ -316,8 +346,8 @@
       "isGenerated": false,
       "generatorScript": null,
       "safeToMoveOrRemove": false,
-      "byteSize": 5439,
-      "sha256": "bf81800914019e98e18971a139b42e5d0466bc01bb9fecd7933aaa15c1881db3"
+      "byteSize": 6801,
+      "sha256": "dada41a1905a10f7e181ea6d5618e484da69f53f70f7e6b0ac30cfd52d623915"
     },
     {
       "path": ".github/workflows/blender.yml",
@@ -346,8 +376,8 @@
       "isGenerated": false,
       "generatorScript": null,
       "safeToMoveOrRemove": false,
-      "byteSize": 548,
-      "sha256": "ed2d7cf25e60d726b298857d9040173d100ec570ae533f645fa55e83104d036e"
+      "byteSize": 1330,
+      "sha256": "aa6024addffbc1e42df86ca18cc044acb1136fdc080384e35fbdc25ab4068420"
     },
     {
       "path": ".github/workflows/distribution-metadata-sync.yml",
@@ -363,21 +393,6 @@
       "safeToMoveOrRemove": false,
       "byteSize": 3273,
       "sha256": "87afa856ee909aa9ce5ed5742b5f1b5d63646c8a287e92684b2ef48248b3b9dc"
-    },
-    {
-      "path": ".github/workflows/docs.yml",
-      "fileType": ".yml",
-      "classification": "configuration",
-      "purpose": "GitHub Actions CI/CD and repository automation workflow definition",
-      "owningSubsystem": "github-governance-ci",
-      "includedInNpmPackage": false,
-      "referencedByCi": true,
-      "referencedByOtherFiles": true,
-      "isGenerated": false,
-      "generatorScript": null,
-      "safeToMoveOrRemove": false,
-      "byteSize": 1671,
-      "sha256": "79aef70d63bcb480b3409483666c8a3dcf78485f04161e9ab5a3946b3f754cc7"
     },
     {
       "path": ".github/workflows/npm-publish.yml",
@@ -436,8 +451,8 @@
       "isGenerated": false,
       "generatorScript": null,
       "safeToMoveOrRemove": false,
-      "byteSize": 8735,
-      "sha256": "aeccbb28398d97458025dd79fa1155f7fa4149d56ea2013ee0c61a812a52287b"
+      "byteSize": 22373,
+      "sha256": "d3cf288c186cf5aacca9b20071b4056f51e66f4e464094bf0dea34b19fb58411"
     },
     {
       "path": "CODE_OF_CONDUCT.md",
@@ -1756,8 +1771,8 @@
       "isGenerated": false,
       "generatorScript": null,
       "safeToMoveOrRemove": false,
-      "byteSize": 3583,
-      "sha256": "cf979555044336a6941431c1aa3872fec44a4394dc454f3ef123f89f3b790d85"
+      "byteSize": 3549,
+      "sha256": "0f009080d7eb65229d925fe94708335e2d5875c077b8e677d2b79450673e3955"
     },
     {
       "path": "docs/audits/current/README.md",
@@ -3722,7 +3737,7 @@
       "generatorScript": null,
       "safeToMoveOrRemove": false,
       "byteSize": 43558,
-      "sha256": "835bfbbc53ead03eab2c243e580387ba93167142e538738be8bf52df3fd6c03b"
+      "sha256": "07bdd15e32125629acb332d74b4e8ca188b34a552eff32a8bf883b5ba4fbc531"
     },
     {
       "path": "package.json",
@@ -3736,8 +3751,8 @@
       "isGenerated": false,
       "generatorScript": null,
       "safeToMoveOrRemove": false,
-      "byteSize": 4833,
-      "sha256": "4c7e63c3c021d8848621e965b2255cdb56c9e1d982faa8bdbde6ad499d9dba1a"
+      "byteSize": 4905,
+      "sha256": "3fdd0fa4032a1b56e80ee7a5199bc13a94c329839d8e7ff3370fb46ac15aa494"
     },
     {
       "path": "packs/README.md",
@@ -4501,8 +4516,8 @@
       "isGenerated": false,
       "generatorScript": null,
       "safeToMoveOrRemove": false,
-      "byteSize": 94215,
-      "sha256": "cea08f5bcacad895762806727e718e67cb731abb7c01e203e2ccc0e4e2bfef9d"
+      "byteSize": 94201,
+      "sha256": "d68750a27049d5c44f23255f759ea38d6a97e2ffd62de5e564bb3a6d1ccd2267"
     },
     {
       "path": "scripts/generate-glb-handoff-report.mjs",
@@ -4816,8 +4831,8 @@
       "isGenerated": false,
       "generatorScript": null,
       "safeToMoveOrRemove": false,
-      "byteSize": 1536,
-      "sha256": "2fb78e8b88ba4e335c96cff625981db760c4620e8072c721e9698929dabfe976"
+      "byteSize": 1946,
+      "sha256": "fddd34675119d9b38c47017f1df5f0eb469cd6676f5d16abed9cf9be1cc2ae2e"
     },
     {
       "path": "scripts/test-adapter-matrix.mjs",
@@ -4906,8 +4921,8 @@
       "isGenerated": false,
       "generatorScript": null,
       "safeToMoveOrRemove": false,
-      "byteSize": 52764,
-      "sha256": "8917f27eecd7183f78acf58d5a077762584afb3a6d810084708ec105a404b2d0"
+      "byteSize": 53251,
+      "sha256": "b10728bbc1112d292f58885ce1b485bb2a0e607eabdf653502f3c03c92c5530a"
     },
     {
       "path": "scripts/test-dev-server.mjs",
@@ -5221,8 +5236,8 @@
       "isGenerated": false,
       "generatorScript": null,
       "safeToMoveOrRemove": false,
-      "byteSize": 33451,
-      "sha256": "83433cc4b26df98652e206cfa56602a8cb69392b314df05a23f789dafa3dffee"
+      "byteSize": 33575,
+      "sha256": "136ba0f30a3ec984c0d47f192baa57382d353ef66f55f5311af0f2b71e940424"
     },
     {
       "path": "skill-reviews/README.md",

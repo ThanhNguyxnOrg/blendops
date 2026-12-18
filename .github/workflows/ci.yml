@@ -12,7 +12,7 @@ permissions:
   contents: read
 
 concurrency:
-  group: blendops-ci-${{ github.ref }}
+  group: blendops-ci-${{ github.event_name }}-${{ github.ref }}
   cancel-in-progress: true
 
 jobs:
@@ -24,4 +24,30 @@ jobs:
       fetch_depth: 0
       package_manager: npm
       cache: npm
-      validation_command: npm run arch:build && npm run audit:sync-digest && npm run ci
+      prepare_command: npm run audit:prepare
+      validation_command: npm run ci
+
+  cli-cross-platform:
+    name: cli-cross-platform (${{ matrix.os }})
+    if: github.event_name != 'workflow_dispatch'
+    runs-on: ${{ matrix.os }}
+    strategy:
+      fail-fast: false
+      matrix:
+        os:
+          - ubuntu-latest
+          - windows-latest
+          - macos-latest
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          fetch-depth: 0
+          persist-credentials: false
+      - uses: actions/setup-node@v7
+        with:
+          node-version: 20
+          cache: npm
+      - run: npm ci
+      - name: Rebuild architecture inventory and synchronize audit digest
+        run: npm run audit:prepare
+      - run: node --test scripts/test-cli-package.mjs scripts/test-glb-handoff.mjs scripts/test-repository-architecture.mjs

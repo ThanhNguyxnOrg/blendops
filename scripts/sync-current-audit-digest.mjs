@@ -41,4 +41,10 @@ for (const relativePath of files) {
   fs.writeFileSync(fullPath, JSON.stringify(document, null, 2) + '\n', 'utf8');
 }
 
-console.log(`Synchronized auditedInputsSha256: ${digest} across ${files.length} current-audit snapshots.`);
+const readmePath = path.join(root, 'docs/audits/current/README.md');
+const readme = fs.readFileSync(readmePath, 'utf8');
+const digestRow = /^(\| \`auditedInputsSha256\` \| \`)[a-f0-9]{64}(\` \|)/m;
+if (!digestRow.test(readme)) throw new Error('Current-audit README digest row is missing or invalid');
+fs.writeFileSync(readmePath, readme.replace(digestRow, (_, before, after) => before + digest + after));
+
+console.log(`Synchronized auditedInputsSha256: ${digest} across ${files.length + 1} current-audit snapshots.`);

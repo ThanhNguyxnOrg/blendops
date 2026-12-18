@@ -95,6 +95,7 @@
     "docs:check": "node scripts/check-docs.mjs",
     "skills:export": "node scripts/export-claude-skills.mjs",
     "ci": "npm run distribution:check && npm run docs:check && npm run catalog:check && npm run operations:check && npm run arch:check && npm run registry:check && npm run evals:check && npm run evals:run && npm run bundles:summaries:check && npm run skills:export && npm test",
+    "audit:prepare": "npm run arch:build && npm run audit:sync-digest",
     "audit:sync-digest": "node scripts/sync-current-audit-digest.mjs",
     "distribution:check": "node scripts/audit-distribution-metadata.mjs --local"
   },

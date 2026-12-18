@@ -363,7 +363,7 @@ export const HISTORICAL_BASELINE = Object.freeze({
       maxPoints: 3,
       awardedPoints: 3,
       status: 'Pass',
-      evidence: 'scripts/check-docs.mjs runs on every push/PR in .github/workflows/docs.yml.',
+      evidence: 'scripts/check-docs.mjs runs on every push/PR in .github/workflows/ci.yml.',
     }),
   }),
 });
@@ -982,10 +982,10 @@ export function generateCurrentAuditArtifacts(rootDir = ROOT_DIR) {
       evidencePaths: [
         'scripts/export-claude-skills.mjs',
         'scripts/test-skills-export.mjs',
-        '.github/workflows/docs.yml',
+        '.github/workflows/ci.yml',
         'package.json',
       ],
-      verificationMethod: 'Pure Node.js fflate (zlibSync) ZIP builder verified byte-for-byte across all 16 skills (SKILL.md, EVAL.md, and references/*) with isolated --output-root concurrency safety in scripts/test-skills-export.mjs; .github/workflows/docs.yml executes npm run ci.',
+      verificationMethod: 'Pure Node.js fflate (zlibSync) ZIP builder verified byte-for-byte across all 16 skills (SKILL.md, EVAL.md, and references/*) with isolated --output-root concurrency safety in scripts/test-skills-export.mjs; .github/workflows/ci.yml executes npm run ci.',
       remainingScope: 'None. Full 14-skill ZIP and folder export runs in CI.',
     },
     {
@@ -1304,7 +1304,7 @@ export function generateCurrentAuditArtifacts(rootDir = ROOT_DIR) {
       activeZeroCompensationBlockers: [],
       resolvedZeroCompensationBlockers: [
         'RESOLVED (F-01): 0/14 SKILL.md files assign Not Run to Artifact status (was 30/14 at 3ea3c35). Guarded by scripts/check-docs.mjs and schemas.',
-        'RESOLVED (F-02): scripts/export-claude-skills.mjs uses pure-Node fflate across all 16 skills (SKILL.md + EVAL.md + references/*) with isolated --output-root concurrency safety and .github/workflows/docs.yml runs npm run ci.',
+        'RESOLVED (F-02): scripts/export-claude-skills.mjs uses pure-Node fflate across all 16 skills (SKILL.md + EVAL.md + references/*) with isolated --output-root concurrency safety and .github/workflows/ci.yml runs npm run ci.',
         'RESOLVED (F-03): 16/16 catalog skills ship validated contract.json files, compiled registry/skills.json + registry/workflow-graph.json (198 edges, 0 progression cycles), and synchronized relative-path Markdown handoff blocks.',
         'RESOLVED (F-04): scripts/run-evals.mjs validates and executes 280 deterministic, contract-routing, and contract-handoff evaluation cases across all 16/16 catalog skills in CI (0 unmigrated prose skills); live_model and blender_runtime modes remain honestly marked Not Run.',
       ],
@@ -1654,7 +1654,7 @@ export function generateCurrentAuditArtifacts(rootDir = ROOT_DIR) {
         measuredScore: 5.0,
         verdict: 'Pass',
         evidenceFiles: [
-          '.github/workflows/docs.yml',
+          '.github/workflows/ci.yml',
           '.gitattributes',
           '.editorconfig',
           '.gitignore',
@@ -1676,7 +1676,7 @@ export function generateCurrentAuditArtifacts(rootDir = ROOT_DIR) {
             maxPoints: 2,
             awardedPoints: 2.0,
             status: 'Pass',
-            evidence: 'F-02 FIXED: scripts/export-claude-skills.mjs uses pure-Node fflate (0 external binary calls) with isolated --output-root concurrency safety, scripts/validate-repository-architecture.mjs validates full tracked-file classification and internal references, and .github/workflows/docs.yml executes npm run ci.',
+            evidence: 'F-02 FIXED: scripts/export-claude-skills.mjs uses pure-Node fflate (0 external binary calls) with isolated --output-root concurrency safety, scripts/validate-repository-architecture.mjs validates full tracked-file classification and internal references, and .github/workflows/ci.yml executes npm run ci.',
           },
         ],
       },
@@ -1843,7 +1843,7 @@ The \`auditedInputsSha256\` digest is governed by [\`../audited-inputs.manifest.
 | ID | Priority | Finding | Baseline State | Current Status | Verification / Remaining Work |
 | :--- | :---: | :--- | :---: | :---: | :--- |
 | **F-01** | **P0** | \`Artifact status: Not Run\` contradiction in 30 skills | \`OPEN\` | **\`FIXED\`** | 0/14 skills affected; guarded in \`check-docs.mjs\` and \`test-skills-export.mjs\`. |
-| **F-02** | **P0** | External \`zip\` binary dependency & partial CI workflow | \`OPEN\` | **\`FIXED\`** | Pure-Node \`fflate\` exports \`SKILL.md\`, \`EVAL.md\`, and \`references/*\` with \`--output-root\` isolation; \`docs.yml\` runs \`npm run ci\`. |
+| **F-02** | **P0** | External \`zip\` binary dependency & partial CI workflow | \`OPEN\` | **\`FIXED\`** | Pure-Node \`fflate\` exports \`SKILL.md\`, \`EVAL.md\`, and \`references/*\` with \`--output-root\` isolation; \`ci.yml\` runs \`npm run ci\`. |
 | **F-03** | **P0** | Machine-readable \`contract.json\` & compiled \`registry/\` | \`OPEN\` | **\`${f03Fixed ? 'FIXED' : 'PARTIALLY_FIXED'}\`** | ${f03Fixed ? '16/16 skills contracted (`4` routing participants + `44` specialist skills), 195-edge acyclic progression graph, and 16/16 relative-path Markdown handoffs.' : `${contractedCount}/16 skills contracted; ${updatedSkills.length - contractedCount}/16 skills pending.`} |
 | **F-04** | **P0** | Structured behavioral evaluation suites & automated runner | \`OPEN\` | **\`${f04Fixed ? 'FIXED' : 'PARTIALLY_FIXED'}\`** | ${f04Fixed ? `16/16 canonical \`.eval.json\` suites (${totalEvalCasesCount} cases: ${contractRoutingCasesCount} \`contract_routing\` + ${contractHandoffCasesCount} \`contract_handoff\` + ${deterministicFixtureCasesCount} \`deterministic_fixture\`, 0 prose-only pending) verified in CI; \`live_model\` and \`blender_runtime\` remain \`Not Run\`.` : `${machineReadableSuitesCount}/16 \`.eval.json\` suites (${totalEvalCasesCount} cases) in CI; ${remainingProseSuitesCount}/16 prose evals pending.`} |
 | **F-05** | **P1** | 8 skills omit 9–11 extended template sections | \`OPEN\` | **\`${f05Fixed ? 'FIXED' : 'OPEN'}\`** | ${f05Fixed ? '16/16 skills include all 9 core + 9 extended sections; guarded in `check-docs.mjs` and `test-skill-templates.mjs`.' : 'Extended template sections missing; tracked in `skill-inventory.json`.'} |

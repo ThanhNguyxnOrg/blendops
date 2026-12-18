@@ -156,6 +156,8 @@ export function classifyTrackedFile(relPath, pkgFiles = []) {
       purpose = 'Repository brand and README header visual asset';
     } else if (relPath === '.github/dependabot.yml') {
       purpose = 'Dependabot weekly npm and GitHub Actions update schedule';
+    } else if (relPath === '.github/CODEOWNERS') {
+      purpose = 'GitHub code ownership and pull request review routing';
     } else {
       purpose = 'GitHub pull request checklist template enforcing pre-PR guards';
     }

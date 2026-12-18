@@ -3,18 +3,18 @@
   "auditPhase": "v1.0.0-current",
   "status": "reconciled-current-state",
   "repository": "ThanhNguyxnOrg/blendops",
-  "branch": "devin/1795444091-scene-state",
-  "sourceCommitSha": "510dd4d2307fcd5042a1a66a24f7d2da771d43bc",
-  "sourceCommitShort": "510dd4d",
-  "sourceCommitDate": "2026-11-23 15:05:30 +0000",
+  "branch": "refactor/share-ci-docs-setup",
+  "sourceCommitSha": "9908fc3c805b833c74b9978f8a7d64722dd9f271",
+  "sourceCommitShort": "9908fc3",
+  "sourceCommitDate": "2026-12-14 22:49:48 +0000",
   "auditProvenance": {
-    "sourceCommitSha": "510dd4d2307fcd5042a1a66a24f7d2da771d43bc",
-    "sourceCommitShort": "510dd4d",
-    "sourceCommitDate": "2026-11-23 15:05:30 +0000",
+    "sourceCommitSha": "9908fc3c805b833c74b9978f8a7d64722dd9f271",
+    "sourceCommitShort": "9908fc3",
+    "sourceCommitDate": "2026-12-14 22:49:48 +0000",
     "workingTreeState": "dirty",
     "snapshotBasis": "working-tree-on-top-of-source-commit",
-    "uncommittedChangeCount": 1,
-    "auditedInputsSha256": "493fb0ccc6fe0d338d295c16263dbf6c27734e077f883278a51aedaf31347f2e",
+    "uncommittedChangeCount": 6,
+    "auditedInputsSha256": "3b38739b1839af02dcd8c88a190880b95261665bb8839e79e2e6e707fddcd6c8",
     "selfReferentialCommitRule": "A Git commit cannot contain its own final commit SHA inside tracked files. sourceCommitSha records the verified HEAD commit present when the generator ran, workingTreeState and snapshotBasis record whether uncommitted working-tree changes were present on top of sourceCommitSha, and auditedInputsSha256 digests the exact audited file contents."
   },
   "historicalBaseline": {
@@ -34,7 +34,7 @@
     "activeZeroCompensationBlockers": [],
     "resolvedZeroCompensationBlockers": [
       "RESOLVED (F-01): 0/14 SKILL.md files assign Not Run to Artifact status (was 30/14 at 3ea3c35). Guarded by scripts/check-docs.mjs and schemas.",
-      "RESOLVED (F-02): scripts/export-claude-skills.mjs uses pure-Node fflate across all 16 skills (SKILL.md + EVAL.md + references/*) with isolated --output-root concurrency safety and .github/workflows/docs.yml runs npm run ci.",
+      "RESOLVED (F-02): scripts/export-claude-skills.mjs uses pure-Node fflate across all 16 skills (SKILL.md + EVAL.md + references/*) with isolated --output-root concurrency safety and .github/workflows/ci.yml runs npm run ci.",
       "RESOLVED (F-03): 16/16 catalog skills ship validated contract.json files, compiled registry/skills.json + registry/workflow-graph.json (198 edges, 0 progression cycles), and synchronized relative-path Markdown handoff blocks.",
       "RESOLVED (F-04): scripts/run-evals.mjs validates and executes 280 deterministic, contract-routing, and contract-handoff evaluation cases across all 16/16 catalog skills in CI (0 unmigrated prose skills); live_model and blender_runtime modes remain honestly marked Not Run."
     ]
@@ -225,7 +225,7 @@
           "maxPoints": 6,
           "awardedPoints": 4.5,
           "status": "Pass",
-          "evidence": "211 reference markdown files across 16 skills (3–4 per skill)."
+          "evidence": "212 reference markdown files across 16 skills (3–4 per skill)."
         },
         {
           "id": "p4-c3",
@@ -401,7 +401,7 @@
       "measuredScore": 5,
       "verdict": "Pass",
       "evidenceFiles": [
-        ".github/workflows/docs.yml",
+        ".github/workflows/ci.yml",
         ".gitattributes",
         ".editorconfig",
         ".gitignore",
@@ -422,7 +422,7 @@
           "maxPoints": 3,
           "awardedPoints": 3,
           "status": "Pass",
-          "evidence": "scripts/check-docs.mjs runs on every push/PR in .github/workflows/docs.yml."
+          "evidence": "scripts/check-docs.mjs runs on every push/PR in .github/workflows/ci.yml."
         },
         {
           "id": "p9-c2",
@@ -430,7 +430,7 @@
           "maxPoints": 2,
           "awardedPoints": 2,
           "status": "Pass",
-          "evidence": "F-02 FIXED: scripts/export-claude-skills.mjs uses pure-Node fflate (0 external binary calls) with isolated --output-root concurrency safety, scripts/validate-repository-architecture.mjs validates full tracked-file classification and internal references, and .github/workflows/docs.yml executes npm run ci."
+          "evidence": "F-02 FIXED: scripts/export-claude-skills.mjs uses pure-Node fflate (0 external binary calls) with isolated --output-root concurrency safety, scripts/validate-repository-architecture.mjs validates full tracked-file classification and internal references, and .github/workflows/ci.yml executes npm run ci."
         }
       ]
     }
