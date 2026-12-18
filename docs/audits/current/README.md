@@ -31,7 +31,7 @@ Because a Git commit cannot honestly contain its own final commit SHA inside tra
 | `workingTreeState` | `dirty` | Whether audited files had uncommitted changes on top of `sourceCommitSha` |
 | `snapshotBasis` | `working-tree-on-top-of-source-commit` | Explicit distinction between a clean committed tree and a working tree on top of `sourceCommitSha` |
 | `uncommittedChangeCount` | `6` | Count of modified/staged/deleted/untracked repository paths outside `docs/audits/current/**` |
-| `auditedInputsSha256` | `5cf37922f9015a544eeecfd7bd88875b7149ca660f6c83ed0dae45521fc77847` | Deterministic SHA-256 content digest across all manifest-declared repository inputs |
+| `auditedInputsSha256` | `3b38739b1839af02dcd8c88a190880b95261665bb8839e79e2e6e707fddcd6c8` | Deterministic SHA-256 content digest across all manifest-declared repository inputs |
 
 ### 1.2 Audited Input Digest Scope & Manifest Governance
 

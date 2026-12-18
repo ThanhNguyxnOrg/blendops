@@ -1101,6 +1101,8 @@ describe('Distributable CLI & Package Readiness', () => {
     }
 
     const currentAuditReadme = fs.readFileSync(path.join(currentAuditDir, 'README.md'), 'utf8');
+    const { auditProvenance } = JSON.parse(fs.readFileSync(path.join(currentAuditDir, 'scorecard.json'), 'utf8'));
+    assert.ok(currentAuditReadme.includes('| `auditedInputsSha256` | `' + auditProvenance.auditedInputsSha256 + '` |'));
     assert.ok(
       !currentAuditReadme.includes('phase-10-current'),
       'docs/audits/current/README.md must not contain stale phase-10-current identifier',

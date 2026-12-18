@@ -188,7 +188,7 @@
       "path": ".github/CODEOWNERS",
       "fileType": "CODEOWNERS",
       "classification": "configuration",
-      "purpose": "GitHub pull request checklist template enforcing pre-PR guards",
+      "purpose": "GitHub code ownership and pull request review routing",
       "owningSubsystem": "github-governance-ci",
       "includedInNpmPackage": false,
       "referencedByCi": false,
@@ -4831,8 +4831,8 @@
       "isGenerated": false,
       "generatorScript": null,
       "safeToMoveOrRemove": false,
-      "byteSize": 1536,
-      "sha256": "2fb78e8b88ba4e335c96cff625981db760c4620e8072c721e9698929dabfe976"
+      "byteSize": 1946,
+      "sha256": "fddd34675119d9b38c47017f1df5f0eb469cd6676f5d16abed9cf9be1cc2ae2e"
     },
     {
       "path": "scripts/test-adapter-matrix.mjs",
@@ -4921,8 +4921,8 @@
       "isGenerated": false,
       "generatorScript": null,
       "safeToMoveOrRemove": false,
-      "byteSize": 53015,
-      "sha256": "c1cf2bb345e57d515552ecedbbe34b6f14ea958edcd5e5b4e15def9dfa1b78f5"
+      "byteSize": 53251,
+      "sha256": "b10728bbc1112d292f58885ce1b485bb2a0e607eabdf653502f3c03c92c5530a"
     },
     {
       "path": "scripts/test-dev-server.mjs",
@@ -5236,8 +5236,8 @@
       "isGenerated": false,
       "generatorScript": null,
       "safeToMoveOrRemove": false,
-      "byteSize": 33451,
-      "sha256": "83433cc4b26df98652e206cfa56602a8cb69392b314df05a23f789dafa3dffee"
+      "byteSize": 33575,
+      "sha256": "136ba0f30a3ec984c0d47f192baa57382d353ef66f55f5311af0f2b71e940424"
     },
     {
       "path": "skill-reviews/README.md",
