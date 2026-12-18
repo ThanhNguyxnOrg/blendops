@@ -27,11 +27,11 @@ Because a Git commit cannot honestly contain its own final commit SHA inside tra
 
 | Provenance Field | Recorded Value | Explanation |
 | :--- | :--- | :--- |
-| `sourceCommitSha` | `510dd4d2307fcd5042a1a66a24f7d2da771d43bc` (`510dd4d`) | Latest verified commit in Git history when the generator executed |
+| `sourceCommitSha` | `9908fc3c805b833c74b9978f8a7d64722dd9f271` (`9908fc3`) | Latest verified commit in Git history when the generator executed |
 | `workingTreeState` | `dirty` | Whether audited files had uncommitted changes on top of `sourceCommitSha` |
 | `snapshotBasis` | `working-tree-on-top-of-source-commit` | Explicit distinction between a clean committed tree and a working tree on top of `sourceCommitSha` |
-| `uncommittedChangeCount` | `1` | Count of modified/staged/deleted/untracked repository paths outside `docs/audits/current/**` |
-| `auditedInputsSha256` | `fc37d1ca64d913f38d4a50acb1296b2442317227dabbc5709993cc284f5e4413` | Deterministic SHA-256 content digest across all manifest-declared repository inputs |
+| `uncommittedChangeCount` | `6` | Count of modified/staged/deleted/untracked repository paths outside `docs/audits/current/**` |
+| `auditedInputsSha256` | `5cf37922f9015a544eeecfd7bd88875b7149ca660f6c83ed0dae45521fc77847` | Deterministic SHA-256 content digest across all manifest-declared repository inputs |
 
 ### 1.2 Audited Input Digest Scope & Manifest Governance
 
@@ -48,7 +48,7 @@ The `auditedInputsSha256` digest is governed by [`../audited-inputs.manifest.jso
 | ID | Priority | Finding | Baseline State | Current Status | Verification / Remaining Work |
 | :--- | :---: | :--- | :---: | :---: | :--- |
 | **F-01** | **P0** | `Artifact status: Not Run` contradiction in 30 skills | `OPEN` | **`FIXED`** | 0/14 skills affected; guarded in `check-docs.mjs` and `test-skills-export.mjs`. |
-| **F-02** | **P0** | External `zip` binary dependency & partial CI workflow | `OPEN` | **`FIXED`** | Pure-Node `fflate` exports `SKILL.md`, `EVAL.md`, and `references/*` with `--output-root` isolation; `docs.yml` runs `npm run ci`. |
+| **F-02** | **P0** | External `zip` binary dependency & partial CI workflow | `OPEN` | **`FIXED`** | Pure-Node `fflate` exports `SKILL.md`, `EVAL.md`, and `references/*` with `--output-root` isolation; `ci.yml` runs `npm run ci`. |
 | **F-03** | **P0** | Machine-readable `contract.json` & compiled `registry/` | `OPEN` | **`FIXED`** | 16/16 skills contracted (`4` routing participants + `44` specialist skills), 195-edge acyclic progression graph, and 16/16 relative-path Markdown handoffs. |
 | **F-04** | **P0** | Structured behavioral evaluation suites & automated runner | `OPEN` | **`FIXED`** | 16/16 canonical `.eval.json` suites (280 cases: 35 `contract_routing` + 76 `contract_handoff` + 169 `deterministic_fixture`, 0 prose-only pending) verified in CI; `live_model` and `blender_runtime` remain `Not Run`. |
 | **F-05** | **P1** | 8 skills omit 9–11 extended template sections | `OPEN` | **`FIXED`** | 16/16 skills include all 9 core + 9 extended sections; guarded in `check-docs.mjs` and `test-skill-templates.mjs`. |

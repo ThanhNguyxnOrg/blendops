@@ -1019,9 +1019,7 @@ describe('Distributable CLI & Package Readiness', () => {
   });
 
   test('Scenario J: Cross-platform CI workflow, v1.0.0-current audit identity, and publishing/E404 boundaries remain enforced', () => {
-    // 1. Verify .github/workflows/ci.yml delegates full CI to the shared Node workflow and docs.yml retains cross-platform CLI package tests
-    const workflowYaml = fs.readFileSync(path.join(ROOT, '.github', 'workflows', 'docs.yml'), 'utf8');
-    assert.match(workflowYaml, /runs-on:\s*ubuntu-latest/);
+    // 1. Verify CI delegates full validation to the shared Node workflow and retains the CLI matrix.
     const ciWorkflowYaml = fs.readFileSync(path.join(ROOT, '.github', 'workflows', 'ci.yml'), 'utf8');
     assert.ok(
       ciWorkflowYaml.includes('uses: ThanhNguyxnOrg/.github/.github/workflows/ci-node.yml@'),
@@ -1029,17 +1027,19 @@ describe('Distributable CLI & Package Readiness', () => {
     );
     assert.match(
       ciWorkflowYaml,
-      /validation_command:\s*npm run arch:build && npm run audit:sync-digest && npm run ci/,
+      /job_name:\s*Verify \(BlendOps\)[\s\S]+prepare_command:\s*npm run audit:prepare\n\s+validation_command:\s*npm run ci/,
       'Shared CI must regenerate architecture metadata and synchronize audit digests before tests',
     );
-    assert.match(workflowYaml, /cli-cross-platform:/);
-    assert.match(workflowYaml, /-\s*ubuntu-latest/);
-    assert.match(workflowYaml, /-\s*windows-latest/);
-    assert.match(workflowYaml, /-\s*macos-latest/);
-    assert.match(workflowYaml, /run:\s*node --test scripts\/test-cli-package\.mjs/);
+    assert.match(ciWorkflowYaml, /cli-cross-platform:/);
+    assert.match(ciWorkflowYaml, /-\s*ubuntu-latest/);
+    assert.match(ciWorkflowYaml, /-\s*windows-latest/);
+    assert.match(ciWorkflowYaml, /-\s*macos-latest/);
+    assert.match(ciWorkflowYaml, /run:\s*npm run audit:prepare\n\s+- run:\s*node --test scripts\/test-cli-package\.mjs/);
 
     // 2. Verify package.json is eligible for a public npm release and Node >=20.0.0 (or >=18)
     const pkgJson = JSON.parse(fs.readFileSync(path.join(ROOT, 'package.json'), 'utf8'));
+    assert.equal(pkgJson.scripts['audit:prepare'], 'npm run arch:build && npm run audit:sync-digest');
+    assert.match(pkgJson.scripts.ci, /(?:^| && )npm run arch:check(?: && |$)/);
     assert.notEqual(pkgJson.private, true, 'package.json must be eligible for npm publication');
     assert.equal(pkgJson.publishConfig?.access, 'public', 'package.json must declare public npm access');
     assert.ok(

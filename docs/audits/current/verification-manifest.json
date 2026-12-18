@@ -3,18 +3,18 @@
   "auditPhase": "v1.0.0-current",
   "releaseVersion": "1.0.0",
   "repository": "ThanhNguyxnOrg/blendops",
-  "branch": "devin/1795444091-scene-state",
-  "sourceCommitSha": "510dd4d2307fcd5042a1a66a24f7d2da771d43bc",
-  "sourceCommitShort": "510dd4d",
-  "sourceCommitDate": "2026-11-23 15:05:30 +0000",
+  "branch": "refactor/share-ci-docs-setup",
+  "sourceCommitSha": "9908fc3c805b833c74b9978f8a7d64722dd9f271",
+  "sourceCommitShort": "9908fc3",
+  "sourceCommitDate": "2026-12-14 22:49:48 +0000",
   "auditProvenance": {
-    "sourceCommitSha": "510dd4d2307fcd5042a1a66a24f7d2da771d43bc",
-    "sourceCommitShort": "510dd4d",
-    "sourceCommitDate": "2026-11-23 15:05:30 +0000",
+    "sourceCommitSha": "9908fc3c805b833c74b9978f8a7d64722dd9f271",
+    "sourceCommitShort": "9908fc3",
+    "sourceCommitDate": "2026-12-14 22:49:48 +0000",
     "workingTreeState": "dirty",
     "snapshotBasis": "working-tree-on-top-of-source-commit",
-    "uncommittedChangeCount": 1,
-    "auditedInputsSha256": "493fb0ccc6fe0d338d295c16263dbf6c27734e077f883278a51aedaf31347f2e",
+    "uncommittedChangeCount": 6,
+    "auditedInputsSha256": "5cf37922f9015a544eeecfd7bd88875b7149ca660f6c83ed0dae45521fc77847",
     "selfReferentialCommitRule": "A Git commit cannot contain its own final commit SHA inside tracked files. sourceCommitSha records the verified HEAD commit present when the generator ran, workingTreeState and snapshotBasis record whether uncommitted working-tree changes were present on top of sourceCommitSha, and auditedInputsSha256 digests the exact audited file contents."
   },
   "commitChain": [
@@ -25,17 +25,17 @@
     },
     {
       "milestone": "BlendOps v1.0.0 Head Snapshot",
-      "commitSha": "510dd4d2307fcd5042a1a66a24f7d2da771d43bc",
+      "commitSha": "9908fc3c805b833c74b9978f8a7d64722dd9f271",
       "summary": "Verified production release baseline covering 48 skills, 4 laws, 10 recipes, SceneSpec/ExecutionPlan compilation, MCP qualification, GLB inspection, and 26 agent install targets"
     }
   ],
   "releaseContext": {
     "releaseTag": "v1.0.0",
     "title": "BlendOps 1.0.0 — Portable Blender Workflow, Knowledge Catalog, Safe Installer & Runtime Qualification",
-    "sourceCommitSha": "510dd4d2307fcd5042a1a66a24f7d2da771d43bc",
+    "sourceCommitSha": "9908fc3c805b833c74b9978f8a7d64722dd9f271",
     "workingTreeState": "dirty",
     "snapshotBasis": "working-tree-on-top-of-source-commit",
-    "auditedInputsSha256": "493fb0ccc6fe0d338d295c16263dbf6c27734e077f883278a51aedaf31347f2e",
+    "auditedInputsSha256": "5cf37922f9015a544eeecfd7bd88875b7149ca660f6c83ed0dae45521fc77847",
     "auditedInputsManifest": "docs/audits/audited-inputs.manifest.json",
     "provenanceNote": "A Git commit cannot embed its own final commit SHA inside tracked files; sourceCommitSha records the verified HEAD present when audit snapshots were generated, while auditedInputsSha256 hashes all inputs declared in docs/audits/audited-inputs.manifest.json."
   },
