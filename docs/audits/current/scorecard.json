@@ -14,7 +14,7 @@
     "workingTreeState": "dirty",
     "snapshotBasis": "working-tree-on-top-of-source-commit",
     "uncommittedChangeCount": 6,
-    "auditedInputsSha256": "5cf37922f9015a544eeecfd7bd88875b7149ca660f6c83ed0dae45521fc77847",
+    "auditedInputsSha256": "206bdb0390d1c5b9ad4f0b40246c28a0e1c98ea410059de172db6200de62d3d9",
     "selfReferentialCommitRule": "A Git commit cannot contain its own final commit SHA inside tracked files. sourceCommitSha records the verified HEAD commit present when the generator ran, workingTreeState and snapshotBasis record whether uncommitted working-tree changes were present on top of sourceCommitSha, and auditedInputsSha256 digests the exact audited file contents."
   },
   "historicalBaseline": {

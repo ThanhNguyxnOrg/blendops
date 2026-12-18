@@ -376,8 +376,8 @@
       "isGenerated": false,
       "generatorScript": null,
       "safeToMoveOrRemove": false,
-      "byteSize": 1305,
-      "sha256": "feb9767a5f92ac0cb43c9055116608749523d92597e30ab75ebf4c72546b2dc6"
+      "byteSize": 1330,
+      "sha256": "aa6024addffbc1e42df86ca18cc044acb1136fdc080384e35fbdc25ab4068420"
     },
     {
       "path": ".github/workflows/distribution-metadata-sync.yml",
@@ -4921,8 +4921,8 @@
       "isGenerated": false,
       "generatorScript": null,
       "safeToMoveOrRemove": false,
-      "byteSize": 52821,
-      "sha256": "7b3a2700988539d154086a080f41ff1d74bda6c123d4dffac47dbaf7e478e209"
+      "byteSize": 53015,
+      "sha256": "c1cf2bb345e57d515552ecedbbe34b6f14ea958edcd5e5b4e15def9dfa1b78f5"
     },
     {
       "path": "scripts/test-dev-server.mjs",

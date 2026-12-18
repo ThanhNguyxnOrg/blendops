@@ -1031,6 +1031,8 @@ describe('Distributable CLI & Package Readiness', () => {
       'Shared CI must regenerate architecture metadata and synchronize audit digests before tests',
     );
     assert.match(ciWorkflowYaml, /cli-cross-platform:/);
+    assert.match(ciWorkflowYaml, /group: blendops-ci-\$\{\{ github\.event_name \}\}-\$\{\{ github\.ref \}\}/);
+    assert.match(ciWorkflowYaml, /if: github\.event_name != 'workflow_dispatch'/);
     assert.match(ciWorkflowYaml, /-\s*ubuntu-latest/);
     assert.match(ciWorkflowYaml, /-\s*windows-latest/);
     assert.match(ciWorkflowYaml, /-\s*macos-latest/);
