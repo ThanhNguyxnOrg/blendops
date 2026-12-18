@@ -206,3 +206,10 @@ Re-declared at 466a4a92232b after prepared commit fcd0a0e8eb2f failed its requir
 
 - chore(deps)(deps): bump fflate (#36) ([9aa2e8a](https://github.com/ThanhNguyxnOrg/blendops/commit/9aa2e8a7323721b101dd48912c6401f1d62e82ac))
 
+## [2.0.3] - 2026-12-18
+
+### Other changes
+
+- chore(agent): sync npm and skills.sh distribution metadata ([9908fc3](https://github.com/ThanhNguyxnOrg/blendops/commit/9908fc3c805b833c74b9978f8a7d64722dd9f271))
+- refactor(ci): fold docs workflow into ci.yml and share audit setup (#38) ([bc3e3da](https://github.com/ThanhNguyxnOrg/blendops/commit/bc3e3da15989cb9defcf961e346835254951304a))
+
