@@ -213,3 +213,9 @@ Re-declared at 466a4a92232b after prepared commit fcd0a0e8eb2f failed its requir
 - chore(agent): sync npm and skills.sh distribution metadata ([9908fc3](https://github.com/ThanhNguyxnOrg/blendops/commit/9908fc3c805b833c74b9978f8a7d64722dd9f271))
 - refactor(ci): fold docs workflow into ci.yml and share audit setup (#38) ([bc3e3da](https://github.com/ThanhNguyxnOrg/blendops/commit/bc3e3da15989cb9defcf961e346835254951304a))
 
+## [2.0.4] - 2026-12-20
+
+### Other changes
+
+- chore(deps)(deps): bump @modelcontextprotocol/sdk (#40) ([5df6700](https://github.com/ThanhNguyxnOrg/blendops/commit/5df670059d0c8235ce6c3de5f41d26c6aebd27cc))
+
