@@ -100,7 +100,7 @@
     "distribution:check": "node scripts/audit-distribution-metadata.mjs --local"
   },
   "dependencies": {
-    "@modelcontextprotocol/sdk": "1.32.2",
+    "@modelcontextprotocol/sdk": "1.32.3",
     "ajv": "8.20.0",
     "fflate": "0.8.4",
     "zod": "4.6.7"
