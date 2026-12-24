@@ -219,3 +219,10 @@ Re-declared at 466a4a92232b after prepared commit fcd0a0e8eb2f failed its requir
 
 - chore(deps)(deps): bump @modelcontextprotocol/sdk (#40) ([5df6700](https://github.com/ThanhNguyxnOrg/blendops/commit/5df670059d0c8235ce6c3de5f41d26c6aebd27cc))
 
+## [2.0.5] - 2026-12-23
+
+### Other changes
+
+- chore(agent): sync npm and skills.sh distribution metadata ([1c1bd84](https://github.com/ThanhNguyxnOrg/blendops/commit/1c1bd84cda645947c19840032619397381d736d6))
+- chore(deps)(deps): bump hono from 4.13.17 to 4.13.28 (#42) ([ac40606](https://github.com/ThanhNguyxnOrg/blendops/commit/ac406060b53e60eeacdac87db86e196d5cdb6d39))
+
